@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meine Buchung</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 50px;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    h1 {
+      color: #1a73e8;
+    }
+    #calendly-widget {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Willkommen auf meiner Buchungsseite!</h1>
+  <p>Hier kannst du direkt einen Termin buchen:</p>
+
+  <!-- Calendly Widget -->
+  <div id="calendly-widget"></div>
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>
+  <script type="text/javascript">
+    Calendly.initInlineWidget({
+      url: 'https://calendly.com/marlon-coin16', // dein Link
+      parentElement: document.getElementById('calendly-widget'),
+      prefill: {},
+      utm: {},
+      minWidth: 320,
+      height: 700
+    });
+  </script>
+
+</body>
+</html>
